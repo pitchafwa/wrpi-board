@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-02T19:15+00:00",
+ "generated": "2026-11-30T22:03+00:00",
  "draft_status": {
   "class": 2026,
   "provisional": false,
@@ -816,7 +816,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 59.0,
-     "fant": 0.179
+     "fant": 0.183
     },
     {
      "p": "Jaleel McLaughlin",
@@ -2643,7 +2643,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 59.0,
-     "fant": 0.179
+     "fant": 0.183
     },
     {
      "p": "Kenneth Dixon",
@@ -3431,7 +3431,7 @@
     {
      "p": "Jaden Shirden",
      "y": 2024,
-     "sim": 57.0,
+     "sim": 56.0,
      "fant": null
     }
    ]
@@ -3662,7 +3662,7 @@
     {
      "p": "Ryquell Armstead",
      "y": 2019,
-     "sim": 65.0,
+     "sim": 64.0,
      "fant": 0.314
     },
     {
@@ -4022,8 +4022,8 @@
     {
      "p": "Zach Evans",
      "y": 2023,
-     "sim": 57.0,
-     "fant": 0.183
+     "sim": 58.0,
+     "fant": 0.179
     },
     {
      "p": "James Cook",
@@ -5171,7 +5171,7 @@
     {
      "p": "Jaden Shirden",
      "y": 2024,
-     "sim": 56.0,
+     "sim": 55.0,
      "fant": null
     }
    ]
@@ -10620,16 +10620,16 @@
    },
    "similar": [
     {
-     "p": "Jordan Mason",
-     "y": 2022,
-     "sim": 65.0,
-     "fant": 0.585
-    },
-    {
      "p": "Jonathan Williams",
      "y": 2016,
      "sim": 65.0,
      "fant": 0.467
+    },
+    {
+     "p": "Jordan Mason",
+     "y": 2022,
+     "sim": 65.0,
+     "fant": 0.585
     },
     {
      "p": "La'Mical Perine",
@@ -10907,7 +10907,7 @@
     {
      "p": "Demetric Felton",
      "y": 2021,
-     "sim": 56.0,
+     "sim": 57.0,
      "fant": 0.258
     },
     {
@@ -12219,7 +12219,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 57.0,
-     "fant": 0.179
+     "fant": 0.183
     }
    ]
   },
@@ -12810,7 +12810,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 61.0,
-     "fant": 0.179
+     "fant": 0.183
     },
     {
      "p": "Jeremy McNichols",
@@ -15420,7 +15420,7 @@
      "p": "Zach Evans",
      "y": 2023,
      "sim": 59.0,
-     "fant": 0.183
+     "fant": 0.179
     },
     {
      "p": "T.J. Logan",
@@ -18015,14 +18015,14 @@
    },
    "similar": [
     {
-     "p": "Brashard Smith",
-     "y": 2025,
-     "sim": 65.0,
+     "p": "Jaden Shirden",
+     "y": 2024,
+     "sim": 66.0,
      "fant": null
     },
     {
-     "p": "Jaden Shirden",
-     "y": 2024,
+     "p": "Brashard Smith",
+     "y": 2025,
      "sim": 65.0,
      "fant": null
     },
@@ -18459,7 +18459,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 58.0,
-     "fant": 0.179
+     "fant": 0.183
     },
     {
      "p": "Bhayshul Tuten",
@@ -18633,7 +18633,7 @@
      "p": "Lew Nichols",
      "y": 2023,
      "sim": 58.0,
-     "fant": 0.179
+     "fant": 0.183
     },
     {
      "p": "Emmett Johnson",
@@ -18852,7 +18852,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.1834,
+   "actual_fantasy_pctl": 0.179,
    "pick": 215.0,
    "nfl_entry_age": 21.5907,
    "breakout_age": 21.3771,
@@ -18939,7 +18939,7 @@
    "is_star_post": 0,
    "low_conf": 1,
    "low_conf_reason": "no athletic testing at all",
-   "actual_fantasy_pctl": 0.179,
+   "actual_fantasy_pctl": 0.1834,
    "pick": 235.0,
    "nfl_entry_age": 21.3771,
    "breakout_age": 20.1643,
@@ -21543,16 +21543,16 @@
    "rupi_pre": 0.4379,
    "raw_post": 21.4254,
    "raw_pre": 10.3788,
-   "diamond_score": 0.3228,
-   "is_diamond": 0,
+   "diamond_score": 0.6945,
+   "is_diamond": 1,
    "is_star_pre": 0,
    "is_star_post": 0,
-   "low_conf": 1,
-   "low_conf_reason": "no verified birth date",
+   "low_conf": 0,
+   "low_conf_reason": "",
    "actual_fantasy_pctl": null,
    "pick": 270.0,
-   "nfl_entry_age": null,
-   "breakout_age": null,
+   "nfl_entry_age": 21.6674,
+   "breakout_age": 20.4545,
    "best_dom": 0.2918,
    "best_rec_ydshare": 0.0459,
    "career_ypc": 7.4573,
@@ -21584,13 +21584,13 @@
     {
      "p": "De'Von Achane",
      "y": 2023,
-     "sim": 66.0,
+     "sim": 67.0,
      "fant": 0.956
     },
     {
      "p": "Keaton Mitchell",
      "y": 2023,
-     "sim": 61.0,
+     "sim": 62.0,
      "fant": 0.572
     },
     {
@@ -21600,16 +21600,16 @@
      "fant": 0.09
     },
     {
-     "p": "Keenan Reynolds",
-     "y": 2016,
-     "sim": 57.0,
-     "fant": 0.09
-    },
-    {
      "p": "Brashard Smith",
      "y": 2025,
      "sim": 57.0,
      "fant": null
+    },
+    {
+     "p": "Keenan Reynolds",
+     "y": 2016,
+     "sim": 57.0,
+     "fant": 0.09
     },
     {
      "p": "Kyren Williams",
@@ -22646,7 +22646,7 @@
     {
      "p": "Ito Smith",
      "y": 2018,
-     "sim": 55.0,
+     "sim": 56.0,
      "fant": 0.511
     },
     {
@@ -24372,16 +24372,16 @@
      "fant": null
     },
     {
-     "p": "Kalel Mullings",
-     "y": 2025,
-     "sim": 61.0,
-     "fant": null
-    },
-    {
      "p": "Hassan Haskins",
      "y": 2022,
      "sim": 61.0,
      "fant": 0.297
+    },
+    {
+     "p": "Kalel Mullings",
+     "y": 2025,
+     "sim": 61.0,
+     "fant": null
     },
     {
      "p": "Brian Robinson Jr.",
@@ -24669,7 +24669,7 @@
    "Year": 2025,
    "era": "prediction",
    "is_udfa": 1,
-   "udfa_type": "projected",
+   "udfa_type": "retro",
    "tier": 1,
    "rupi_post": 0.0327,
    "rupi_pre": 0.1438,
@@ -24897,7 +24897,7 @@
      "p": "Zach Evans",
      "y": 2023,
      "sim": 60.0,
-     "fant": 0.183
+     "fant": 0.179
     },
     {
      "p": "T.J. Logan",

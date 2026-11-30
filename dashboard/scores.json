@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-02T19:15+00:00",
+ "generated": "2026-11-30T22:03+00:00",
  "draft_status": {
   "class": 2026,
   "provisional": false,
@@ -122,7 +122,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9448,
+   "actual_fantasy_pctl": 0.942,
    "actual_pctl_post": 0.9883,
    "pick": 4.0,
    "nfl_entry_age": 20.5421,
@@ -186,7 +186,7 @@
      "p": "Juju Smith-Schuster",
      "y": 2017,
      "sim": 68.0,
-     "fant": 0.967
+     "fant": 0.97
     },
     {
      "p": "Chris Godwin",
@@ -305,7 +305,7 @@
     {
      "p": "Travis Fulgham",
      "y": 2019,
-     "sim": 68.0,
+     "sim": 69.0,
      "fant": 0.845
     },
     {
@@ -876,7 +876,7 @@
      "p": "N'Keal Harry",
      "y": 2019,
      "sim": 69.0,
-     "fant": 0.644
+     "fant": 0.646
     },
     {
      "p": "Chase Claypool",
@@ -1002,7 +1002,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Allen Lazard",
@@ -1326,7 +1326,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 71.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Keevan Lucas",
@@ -1356,7 +1356,7 @@
      "p": "Penny Hart",
      "y": 2019,
      "sim": 65.0,
-     "fant": 0.434
+     "fant": 0.431
     }
    ]
   },
@@ -1458,7 +1458,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 67.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Justin Hardy",
@@ -1674,7 +1674,7 @@
      "p": "Demarcus Robinson",
      "y": 2016,
      "sim": 66.0,
-     "fant": 0.693
+     "fant": 0.696
     },
     {
      "p": "Trishton Jackson",
@@ -1902,7 +1902,7 @@
      "p": "Sterling Shepard",
      "y": 2016,
      "sim": 68.0,
-     "fant": 0.917
+     "fant": 0.92
     },
     {
      "p": "Efton Chism III",
@@ -2711,7 +2711,7 @@
     {
      "p": "Jaylen Smith",
      "y": 2019,
-     "sim": 66.0,
+     "sim": 67.0,
      "fant": 0.209
     },
     {
@@ -2940,7 +2940,7 @@
      "p": "Kenny Golladay",
      "y": 2017,
      "sim": 62.0,
-     "fant": 0.925
+     "fant": 0.928
     },
     {
      "p": "Kevin White",
@@ -3168,7 +3168,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 64.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Ryan Davis",
@@ -3264,7 +3264,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 72.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Ryan Switzer",
@@ -3852,7 +3852,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 58.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Frank Darby",
@@ -3969,16 +3969,16 @@
      "fant": 0.209
     },
     {
-     "p": "Tayvion Robinson",
-     "y": 2024,
-     "sim": 61.0,
-     "fant": null
-    },
-    {
      "p": "Isaiah Bond",
      "y": 2025,
      "sim": 61.0,
      "fant": null
+    },
+    {
+     "p": "Demarcus Ayers",
+     "y": 2016,
+     "sim": 60.0,
+     "fant": 0.209
     }
    ]
   },
@@ -4068,7 +4068,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 69.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Rico Bussey",
@@ -4656,7 +4656,7 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Devin Duvernay",
@@ -4860,7 +4860,7 @@
      "p": "Juju Smith-Schuster",
      "y": 2017,
      "sim": 69.0,
-     "fant": 0.967
+     "fant": 0.97
     },
     {
      "p": "Jack Bech",
@@ -5024,7 +5024,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9171,
+   "actual_fantasy_pctl": 0.9199,
    "actual_pctl_post": 0.7131,
    "pick": 40.0,
    "nfl_entry_age": 22.8884,
@@ -5322,13 +5322,13 @@
      "p": "James Washington",
      "y": 2018,
      "sim": 64.0,
-     "fant": 0.696
+     "fant": 0.699
     },
     {
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "Jalen Royals",
@@ -5822,7 +5822,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6934,
+   "actual_fantasy_pctl": 0.6961,
    "actual_pctl_post": 0.7097,
    "pick": 126.0,
    "nfl_entry_age": 21.2786,
@@ -6114,7 +6114,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 71.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "De'Zhaun Stribling",
@@ -6392,7 +6392,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.5083,
+   "actual_fantasy_pctl": 0.511,
    "actual_pctl_post": 0.3272,
    "pick": 163.0,
    "nfl_entry_age": 22.4942,
@@ -6734,7 +6734,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.721,
+   "actual_fantasy_pctl": 0.7238,
    "actual_pctl_post": 0.2903,
    "pick": 270.0,
    "nfl_entry_age": 20.449,
@@ -7044,7 +7044,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 70.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Dazz Newsome",
@@ -7056,7 +7056,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 67.0,
-     "fant": 0.878
+     "fant": 0.876
     }
    ]
   },
@@ -7500,7 +7500,7 @@
      "p": "Kenny Golladay",
      "y": 2017,
      "sim": 66.0,
-     "fant": 0.925
+     "fant": 0.928
     },
     {
      "p": "Courtland Sutton",
@@ -8763,8 +8763,8 @@
      "fant": null
     },
     {
-     "p": "Rashawn Scott",
-     "y": 2016,
+     "p": "Tre Nixon",
+     "y": 2021,
      "sim": 62.0,
      "fant": 0.209
     }
@@ -9192,7 +9192,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 69.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Jaleel Scott",
@@ -9333,10 +9333,10 @@
      "fant": 0.851
     },
     {
-     "p": "Makai Lemon",
-     "y": 2026,
+     "p": "Curtis Samuel",
+     "y": 2017,
      "sim": 62.0,
-     "fant": null
+     "fant": 0.892
     }
    ]
   },
@@ -9356,7 +9356,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9669,
+   "actual_fantasy_pctl": 0.9696,
    "actual_pctl_post": 0.948,
    "pick": 62.0,
    "nfl_entry_age": 20.1095,
@@ -9432,7 +9432,7 @@
      "p": "Amari Cooper",
      "y": 2015,
      "sim": 66.0,
-     "fant": 0.945
+     "fant": 0.942
     },
     {
      "p": "Chris Godwin",
@@ -9558,7 +9558,7 @@
      "p": "Jalin Marshall",
      "y": 2016,
      "sim": 62.0,
-     "fant": 0.721
+     "fant": 0.724
     },
     {
      "p": "John Ross",
@@ -9774,7 +9774,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 62.0,
-     "fant": 0.704
+     "fant": 0.707
     },
     {
      "p": "Sammie Coates",
@@ -9792,7 +9792,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 60.0,
-     "fant": 0.948
+     "fant": 0.945
     }
    ]
   },
@@ -9888,13 +9888,13 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 63.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Michael Gallup",
@@ -9906,7 +9906,7 @@
      "p": "James Washington",
      "y": 2018,
      "sim": 63.0,
-     "fant": 0.696
+     "fant": 0.699
     }
    ]
   },
@@ -10110,7 +10110,7 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 70.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Jaylin Noel",
@@ -10134,7 +10134,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.948
+     "fant": 0.945
     }
    ]
   },
@@ -10382,7 +10382,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9254,
+   "actual_fantasy_pctl": 0.9282,
    "actual_pctl_post": 0.8138,
    "pick": 96.0,
    "nfl_entry_age": 23.1622,
@@ -10560,7 +10560,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 69.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Erik Ezukanma",
@@ -10590,7 +10590,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 61.0,
-     "fant": 0.704
+     "fant": 0.707
     }
    ]
   },
@@ -10680,7 +10680,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Rashod Bateman",
@@ -10806,7 +10806,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 61.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Jacolby George",
@@ -11244,7 +11244,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 71.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "Jahan Dotson",
@@ -11838,7 +11838,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 67.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Shi Smith",
@@ -11928,7 +11928,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 76.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Victor Bolden",
@@ -12048,7 +12048,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 75.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Rico Bussey",
@@ -12072,7 +12072,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.97
+     "fant": 0.967
     }
    ]
   },
@@ -12744,7 +12744,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Demarcus Ayers",
@@ -12756,7 +12756,7 @@
      "p": "Penny Hart",
      "y": 2019,
      "sim": 65.0,
-     "fant": 0.434
+     "fant": 0.431
     }
    ]
   },
@@ -12870,7 +12870,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 68.0,
-     "fant": 0.724
+     "fant": 0.693
     }
    ]
   },
@@ -12972,7 +12972,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 58.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "Tyler Johnson",
@@ -13541,7 +13541,7 @@
     {
      "p": "Mack Hollins",
      "y": 2017,
-     "sim": 66.0,
+     "sim": 67.0,
      "fant": 0.677
     },
     {
@@ -13986,7 +13986,7 @@
      "p": "Parris Campbell",
      "y": 2019,
      "sim": 58.0,
-     "fant": 0.702
+     "fant": 0.704
     },
     {
      "p": "Cornell Powell",
@@ -13998,7 +13998,7 @@
      "p": "Jalin Marshall",
      "y": 2016,
      "sim": 58.0,
-     "fant": 0.721
+     "fant": 0.724
     },
     {
      "p": "Michael Rector",
@@ -14220,7 +14220,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 73.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Caullin Lacy",
@@ -14334,7 +14334,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 72.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Ryan Davis",
@@ -14550,7 +14550,7 @@
      "p": "Hunter Renfrow",
      "y": 2019,
      "sim": 60.0,
-     "fant": 0.876
+     "fant": 0.878
     },
     {
      "p": "Chris Jones",
@@ -15126,7 +15126,7 @@
      "p": "Austin Mack",
      "y": 2020,
      "sim": 63.0,
-     "fant": 0.511
+     "fant": 0.514
     },
     {
      "p": "Jordan Whittington",
@@ -15170,7 +15170,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9392,
+   "actual_fantasy_pctl": 0.9365,
    "actual_pctl_post": 0.995,
    "pick": 24.0,
    "nfl_entry_age": 20.7173,
@@ -15234,13 +15234,13 @@
      "p": "Jalen Reagor",
      "y": 2020,
      "sim": 68.0,
-     "fant": 0.646
+     "fant": 0.649
     },
     {
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 63.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Sammie Coates",
@@ -15264,7 +15264,7 @@
      "p": "Amari Cooper",
      "y": 2015,
      "sim": 58.0,
-     "fant": 0.945
+     "fant": 0.942
     }
    ]
   },
@@ -15366,7 +15366,7 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 60.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Kalija Lipscomb",
@@ -15378,7 +15378,7 @@
      "p": "James Washington",
      "y": 2018,
      "sim": 59.0,
-     "fant": 0.696
+     "fant": 0.699
     }
    ]
   },
@@ -15512,7 +15512,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6961,
+   "actual_fantasy_pctl": 0.6989,
    "actual_pctl_post": 0.948,
    "pick": 60.0,
    "nfl_entry_age": 21.7495,
@@ -15696,7 +15696,7 @@
      "p": "Kenny Golladay",
      "y": 2017,
      "sim": 67.0,
-     "fant": 0.925
+     "fant": 0.928
     },
     {
      "p": "Keyarris Garrett",
@@ -15740,7 +15740,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7127,
+   "actual_fantasy_pctl": 0.7155,
    "actual_pctl_post": 0.8389,
    "pick": 44.0,
    "nfl_entry_age": 22.193,
@@ -15810,7 +15810,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 70.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Ihmir Smith-Marsette",
@@ -15834,7 +15834,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.699
+     "fant": 0.702
     }
    ]
   },
@@ -15936,7 +15936,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Rashee Rice",
@@ -16146,7 +16146,7 @@
      "p": "Jalin Marshall",
      "y": 2016,
      "sim": 69.0,
-     "fant": 0.721
+     "fant": 0.724
     },
     {
      "p": "Curtis Samuel",
@@ -16608,7 +16608,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 67.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Tyler Lockett",
@@ -16620,7 +16620,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Tyler Scott",
@@ -16739,7 +16739,7 @@
     {
      "p": "Puka Nacua",
      "y": 2023,
-     "sim": 60.0,
+     "sim": 61.0,
      "fant": null
     },
     {
@@ -17076,7 +17076,7 @@
      "p": "Demarcus Robinson",
      "y": 2016,
      "sim": 62.0,
-     "fant": 0.693
+     "fant": 0.696
     },
     {
      "p": "DaVaris Daniels",
@@ -17178,7 +17178,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 67.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Felton Davis",
@@ -17286,7 +17286,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Junior Bergen",
@@ -17640,13 +17640,13 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "N'Keal Harry",
      "y": 2019,
      "sim": 63.0,
-     "fant": 0.644
+     "fant": 0.646
     },
     {
      "p": "Keyarris Garrett",
@@ -17792,7 +17792,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7182,
+   "actual_fantasy_pctl": 0.721,
    "actual_pctl_post": 0.349,
    "pick": 210.0,
    "nfl_entry_age": 22.2396,
@@ -17970,7 +17970,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 68.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Caullin Lacy",
@@ -19013,7 +19013,7 @@
     {
      "p": "Ryan Flournoy",
      "y": 2024,
-     "sim": 60.0,
+     "sim": 59.0,
      "fant": null
     },
     {
@@ -19248,7 +19248,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 62.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "Johnny Johnson II",
@@ -19482,7 +19482,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 60.0,
-     "fant": 0.718
+     "fant": 0.721
     }
    ]
   },
@@ -19803,14 +19803,14 @@
      "fant": 0.452
     },
     {
-     "p": "Johnny Johnson II",
-     "y": 2022,
+     "p": "Travin Dural",
+     "y": 2017,
      "sim": 64.0,
      "fant": 0.209
     },
     {
-     "p": "Travin Dural",
-     "y": 2017,
+     "p": "Johnny Johnson II",
+     "y": 2022,
      "sim": 64.0,
      "fant": 0.209
     },
@@ -20186,7 +20186,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6436,
+   "actual_fantasy_pctl": 0.6464,
    "actual_pctl_post": 0.9799,
    "pick": 32.0,
    "nfl_entry_age": 21.0404,
@@ -20250,7 +20250,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 72.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "J.J. Arcega-Whiteside",
@@ -20592,7 +20592,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 81.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "Jerome Lane",
@@ -20610,7 +20610,7 @@
      "p": "N'Keal Harry",
      "y": 2019,
      "sim": 68.0,
-     "fant": 0.644
+     "fant": 0.646
     },
     {
      "p": "CJ Johnson",
@@ -20718,7 +20718,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 67.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "Xavier Legette",
@@ -20838,7 +20838,7 @@
      "p": "John Metchie",
      "y": 2022,
      "sim": 60.0,
-     "fant": 0.649
+     "fant": 0.644
     },
     {
      "p": "Ray-Ray McCloud",
@@ -20933,14 +20933,14 @@
     {
      "p": "Malik Washington",
      "y": 2024,
-     "sim": 71.0,
+     "sim": 72.0,
      "fant": null
     },
     {
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 68.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Tyler Lockett",
@@ -20984,7 +20984,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9558,
+   "actual_fantasy_pctl": 0.953,
    "actual_pctl_post": 0.6309,
    "pick": 64.0,
    "nfl_entry_age": 21.0486,
@@ -21098,7 +21098,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7017,
+   "actual_fantasy_pctl": 0.7044,
    "actual_pctl_post": 0.802,
    "pick": 59.0,
    "nfl_entry_age": 21.462,
@@ -21180,7 +21180,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 61.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Chris Conley",
@@ -21212,7 +21212,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.942,
+   "actual_fantasy_pctl": 0.9392,
    "actual_pctl_post": 0.8188,
    "pick": 66.0,
    "nfl_entry_age": 22.4914,
@@ -21402,7 +21402,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 67.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Jaleel Scott",
@@ -21534,7 +21534,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 55.0,
-     "fant": 0.439
+     "fant": 0.436
     }
    ]
   },
@@ -21618,7 +21618,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Chris Conley",
@@ -21738,7 +21738,7 @@
      "p": "Kenny Golladay",
      "y": 2017,
      "sim": 64.0,
-     "fant": 0.925
+     "fant": 0.928
     },
     {
      "p": "Jeff Caldwell",
@@ -21750,7 +21750,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Jayden Higgins",
@@ -21966,7 +21966,7 @@
      "p": "Demarcus Robinson",
      "y": 2016,
      "sim": 65.0,
-     "fant": 0.693
+     "fant": 0.696
     },
     {
      "p": "Tamorrion Terry",
@@ -22188,7 +22188,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 72.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Demarcus Ayers",
@@ -22200,7 +22200,7 @@
      "p": "Penny Hart",
      "y": 2019,
      "sim": 69.0,
-     "fant": 0.434
+     "fant": 0.431
     },
     {
      "p": "K.J. Hamler",
@@ -22466,7 +22466,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.4337,
+   "actual_fantasy_pctl": 0.4309,
    "actual_pctl_post": 0.5151,
    "pick": 270.0,
    "nfl_entry_age": 22.4914,
@@ -22542,7 +22542,7 @@
      "p": "Jaelon Darden",
      "y": 2021,
      "sim": 67.0,
-     "fant": 0.436
+     "fant": 0.434
     },
     {
      "p": "Demarcus Ayers",
@@ -23106,7 +23106,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 67.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Preston Williams",
@@ -23150,7 +23150,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.8757,
+   "actual_fantasy_pctl": 0.8785,
    "actual_pctl_post": 0.198,
    "pick": 149.0,
    "nfl_entry_age": 23.0308,
@@ -23459,7 +23459,7 @@
     {
      "p": "Cedric Tillman",
      "y": 2023,
-     "sim": 63.0,
+     "sim": 64.0,
      "fant": null
     },
     {
@@ -23688,7 +23688,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Preston Williams",
@@ -23793,16 +23793,16 @@
      "fant": 0.89
     },
     {
+     "p": "Brandon Aiyuk",
+     "y": 2020,
+     "sim": 61.0,
+     "fant": 0.945
+    },
+    {
      "p": "Jordan Payton",
      "y": 2016,
      "sim": 61.0,
      "fant": 0.209
-    },
-    {
-     "p": "Brandon Aiyuk",
-     "y": 2020,
-     "sim": 61.0,
-     "fant": 0.948
     },
     {
      "p": "Elijhah Badger",
@@ -23901,34 +23901,34 @@
      "fant": null
     },
     {
-     "p": "Dazz Newsome",
-     "y": 2021,
-     "sim": 72.0,
-     "fant": 0.209
-    },
-    {
      "p": "Nyqwan Murray",
      "y": 2019,
      "sim": 72.0,
      "fant": 0.209
     },
     {
-     "p": "Tayvion Robinson",
-     "y": 2024,
-     "sim": 71.0,
-     "fant": null
+     "p": "Dazz Newsome",
+     "y": 2021,
+     "sim": 72.0,
+     "fant": 0.209
     },
     {
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 70.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Isaiah Williams",
      "y": 2024,
      "sim": 69.0,
      "fant": null
+    },
+    {
+     "p": "Aaron Fuller",
+     "y": 2020,
+     "sim": 69.0,
+     "fant": 0.209
     }
    ]
   },
@@ -24138,7 +24138,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Tyre Brady",
@@ -25605,12 +25605,6 @@
    },
    "similar": [
     {
-     "p": "Tayvion Robinson",
-     "y": 2024,
-     "sim": 74.0,
-     "fant": null
-    },
-    {
      "p": "Dazz Newsome",
      "y": 2021,
      "sim": 74.0,
@@ -25636,6 +25630,12 @@
     },
     {
      "p": "Ainias Smith",
+     "y": 2024,
+     "sim": 70.0,
+     "fant": null
+    },
+    {
+     "p": "Tayvion Robinson",
      "y": 2024,
      "sim": 70.0,
      "fant": null
@@ -25740,7 +25740,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 60.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "Jalen McMillan",
@@ -25886,7 +25886,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6464,
+   "actual_fantasy_pctl": 0.6492,
    "actual_pctl_post": 0.9732,
    "pick": 21.0,
    "nfl_entry_age": 20.9966,
@@ -25950,13 +25950,13 @@
      "p": "D.J. Moore",
      "y": 2018,
      "sim": 68.0,
-     "fant": 0.939
+     "fant": 0.936
     },
     {
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 62.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Christian Kirk",
@@ -26183,7 +26183,7 @@
     {
      "p": "Mecole Hardman",
      "y": 2019,
-     "sim": 63.0,
+     "sim": 64.0,
      "fant": 0.831
     },
     {
@@ -26196,7 +26196,7 @@
      "p": "Kadarius Toney",
      "y": 2021,
      "sim": 63.0,
-     "fant": 0.71
+     "fant": 0.713
     },
     {
      "p": "Freddie Swain",
@@ -26228,7 +26228,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9475,
+   "actual_fantasy_pctl": 0.9448,
    "actual_pctl_post": 0.8507,
    "pick": 25.0,
    "nfl_entry_age": 21.7933,
@@ -26406,7 +26406,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 74.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Demarcus Ayers",
@@ -26550,7 +26550,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 59.0,
-     "fant": 0.715
+     "fant": 0.718
     }
    ]
   },
@@ -26570,7 +26570,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9365,
+   "actual_fantasy_pctl": 0.9337,
    "actual_pctl_post": 0.7903,
    "pick": 34.0,
    "nfl_entry_age": 22.2396,
@@ -26766,7 +26766,7 @@
      "p": "Treylon Burks",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.724
+     "fant": 0.693
     },
     {
      "p": "Xavier Legette",
@@ -26862,7 +26862,7 @@
      "p": "D.K. Metcalf",
      "y": 2019,
      "sim": 69.0,
-     "fant": 0.956
+     "fant": 0.953
     },
     {
      "p": "Devin Funchess",
@@ -26880,13 +26880,13 @@
      "p": "N'Keal Harry",
      "y": 2019,
      "sim": 67.0,
-     "fant": 0.644
+     "fant": 0.646
     },
     {
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Elijah Higgins",
@@ -26988,7 +26988,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Drake London",
@@ -26999,7 +26999,7 @@
     {
      "p": "Elijah Sarratt",
      "y": 2026,
-     "sim": 62.0,
+     "sim": 63.0,
      "fant": null
     },
     {
@@ -27552,7 +27552,7 @@
      "p": "Sterling Shepard",
      "y": 2016,
      "sim": 69.0,
-     "fant": 0.917
+     "fant": 0.92
     },
     {
      "p": "Jaylin Noel",
@@ -27564,13 +27564,13 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 66.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Corey Coleman",
@@ -27678,7 +27678,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 63.0,
-     "fant": 0.704
+     "fant": 0.707
     },
     {
      "p": "Jordan Payton",
@@ -27786,7 +27786,7 @@
      "p": "Quez Watkins",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.707
+     "fant": 0.71
     },
     {
      "p": "Jahan Dotson",
@@ -27912,7 +27912,7 @@
      "p": "Parris Campbell",
      "y": 2019,
      "sim": 62.0,
-     "fant": 0.702
+     "fant": 0.704
     },
     {
      "p": "Quentin Johnston",
@@ -28014,7 +28014,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 69.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Allen Lazard",
@@ -28032,7 +28032,7 @@
      "p": "Kenny Golladay",
      "y": 2017,
      "sim": 65.0,
-     "fant": 0.925
+     "fant": 0.928
     }
    ]
   },
@@ -28052,7 +28052,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7044,
+   "actual_fantasy_pctl": 0.7072,
    "actual_pctl_post": 0.6611,
    "pick": 270.0,
    "nfl_entry_age": 21.7659,
@@ -28394,7 +28394,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7155,
+   "actual_fantasy_pctl": 0.7182,
    "actual_pctl_post": 0.6342,
    "pick": 207.0,
    "nfl_entry_age": 21.1964,
@@ -28736,7 +28736,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7072,
+   "actual_fantasy_pctl": 0.7099,
    "actual_pctl_post": 0.6728,
    "pick": 200.0,
    "nfl_entry_age": 21.5633,
@@ -28800,7 +28800,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Tai Felton",
@@ -29609,7 +29609,7 @@
     {
      "p": "Luke McCaffrey",
      "y": 2024,
-     "sim": 65.0,
+     "sim": 66.0,
      "fant": null
     },
     {
@@ -29622,7 +29622,7 @@
      "p": "Demarcus Robinson",
      "y": 2016,
      "sim": 63.0,
-     "fant": 0.693
+     "fant": 0.696
     },
     {
      "p": "Elijhah Badger",
@@ -31419,16 +31419,16 @@
    },
    "similar": [
     {
+     "p": "Hunter Renfrow",
+     "y": 2019,
+     "sim": 72.0,
+     "fant": 0.878
+    },
+    {
      "p": "DeAndrew White",
      "y": 2015,
      "sim": 72.0,
      "fant": 0.209
-    },
-    {
-     "p": "Hunter Renfrow",
-     "y": 2019,
-     "sim": 72.0,
-     "fant": 0.876
     },
     {
      "p": "Steven Mitchell",
@@ -31586,7 +31586,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.511,
+   "actual_fantasy_pctl": 0.5138,
    "actual_pctl_post": 0.0017,
    "pick": 270.0,
    "nfl_entry_age": 22.3354,
@@ -31814,7 +31814,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.953,
+   "actual_fantasy_pctl": 0.9503,
    "actual_pctl_post": 0.3104,
    "pick": 6.0,
    "nfl_entry_age": 22.1027,
@@ -31902,7 +31902,7 @@
      "p": "John Metchie",
      "y": 2022,
      "sim": 61.0,
-     "fant": 0.649
+     "fant": 0.644
     },
     {
      "p": "Tahj Washington",
@@ -31928,7 +31928,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9503,
+   "actual_fantasy_pctl": 0.9475,
    "actual_pctl_post": 0.7836,
    "pick": 10.0,
    "nfl_entry_age": 22.1328,
@@ -31992,7 +31992,7 @@
      "p": "Jameson Williams",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.92
+     "fant": 0.917
     },
     {
      "p": "Tai Felton",
@@ -32112,7 +32112,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "Dillon Mitchell",
@@ -32130,7 +32130,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "KD Cannon",
@@ -32270,7 +32270,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7099,
+   "actual_fantasy_pctl": 0.7127,
    "actual_pctl_post": 0.5604,
    "pick": 20.0,
    "nfl_entry_age": 21.9302,
@@ -32448,7 +32448,7 @@
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Jamison Crowder",
@@ -32676,7 +32676,7 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 67.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Malik Washington",
@@ -33036,7 +33036,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Rakim Jarrett",
@@ -33048,7 +33048,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.934
+     "fant": 0.925
     }
    ]
   },
@@ -33147,14 +33147,14 @@
      "fant": 0.209
     },
     {
-     "p": "Kyren Lacy",
-     "y": 2024,
+     "p": "Puka Nacua",
+     "y": 2023,
      "sim": 62.0,
      "fant": null
     },
     {
-     "p": "Puka Nacua",
-     "y": 2023,
+     "p": "Kyren Lacy",
+     "y": 2024,
      "sim": 62.0,
      "fant": null
     },
@@ -33378,7 +33378,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Deontay Burnett",
@@ -33600,7 +33600,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Terrace Marshall Jr.",
@@ -33638,7 +33638,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.4365,
+   "actual_fantasy_pctl": 0.4337,
    "actual_pctl_post": 0.7047,
    "pick": 129.0,
    "nfl_entry_age": 21.9658,
@@ -33702,13 +33702,13 @@
      "p": "Penny Hart",
      "y": 2019,
      "sim": 68.0,
-     "fant": 0.434
+     "fant": 0.431
     },
     {
      "p": "Wan'Dale Robinson",
      "y": 2022,
      "sim": 67.0,
-     "fant": 0.878
+     "fant": 0.876
     },
     {
      "p": "Isaiah McKenzie",
@@ -33816,13 +33816,13 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 73.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Chris Olave",
      "y": 2022,
      "sim": 70.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Reggie Virgil",
@@ -33845,7 +33845,7 @@
     {
      "p": "Tai Felton",
      "y": 2025,
-     "sim": 64.0,
+     "sim": 65.0,
      "fant": null
     }
    ]
@@ -33866,7 +33866,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.4309,
+   "actual_fantasy_pctl": 0.4392,
    "actual_pctl_post": 0.3389,
    "pick": 179.0,
    "nfl_entry_age": 23.1567,
@@ -34062,7 +34062,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 63.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Ryan Davis",
@@ -34164,7 +34164,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 66.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "ArDarius Stewart",
@@ -34289,7 +34289,7 @@
     {
      "p": "KeeSean Johnson",
      "y": 2019,
-     "sim": 58.0,
+     "sim": 59.0,
      "fant": 0.566
     },
     {
@@ -34416,7 +34416,7 @@
      "p": "Austin Mack",
      "y": 2020,
      "sim": 61.0,
-     "fant": 0.511
+     "fant": 0.514
     }
    ]
   },
@@ -34500,7 +34500,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 77.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Jamari Thrash",
@@ -34512,7 +34512,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 65.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Eric Rivers",
@@ -34635,16 +34635,16 @@
      "fant": 0.209
     },
     {
-     "p": "Tayvion Robinson",
-     "y": 2024,
-     "sim": 67.0,
-     "fant": null
-    },
-    {
      "p": "Dominic Lovett",
      "y": 2025,
      "sim": 66.0,
      "fant": null
+    },
+    {
+     "p": "Shelton Gibson",
+     "y": 2017,
+     "sim": 65.0,
+     "fant": 0.209
     }
    ]
   },
@@ -34854,7 +34854,7 @@
      "p": "Demarcus Robinson",
      "y": 2016,
      "sim": 61.0,
-     "fant": 0.693
+     "fant": 0.696
     },
     {
      "p": "Chad Hansen",
@@ -35310,7 +35310,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 66.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "Gabriel Davis",
@@ -35418,7 +35418,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 68.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Dres Anderson",
@@ -35442,7 +35442,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 61.0,
-     "fant": 0.699
+     "fant": 0.702
     }
    ]
   },
@@ -35651,7 +35651,7 @@
     {
      "p": "Braylon Sanders",
      "y": 2022,
-     "sim": 68.0,
+     "sim": 67.0,
      "fant": 0.209
     },
     {
@@ -36146,7 +36146,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.4392,
+   "actual_fantasy_pctl": 0.4365,
    "actual_pctl_post": 0.0017,
    "pick": 270.0,
    "nfl_entry_age": 22.6338,
@@ -36453,12 +36453,6 @@
      "fant": 0.209
     },
     {
-     "p": "Cam Phillips",
-     "y": 2018,
-     "sim": 62.0,
-     "fant": 0.209
-    },
-    {
      "p": "Jordan Lasley",
      "y": 2018,
      "sim": 62.0,
@@ -36467,6 +36461,12 @@
     {
      "p": "Johnny Johnson II",
      "y": 2022,
+     "sim": 62.0,
+     "fant": 0.209
+    },
+    {
+     "p": "Cam Phillips",
+     "y": 2018,
      "sim": 62.0,
      "fant": 0.209
     }
@@ -36552,7 +36552,7 @@
      "p": "Hunter Renfrow",
      "y": 2019,
      "sim": 70.0,
-     "fant": 0.876
+     "fant": 0.878
     },
     {
      "p": "Alex Wesley",
@@ -36912,13 +36912,13 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.936
+     "fant": 0.934
     },
     {
      "p": "Jaelen Strong",
@@ -36944,7 +36944,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9696,
+   "actual_fantasy_pctl": 0.9669,
    "actual_pctl_post": 0.7953,
    "pick": 11.0,
    "nfl_entry_age": 21.514,
@@ -37008,7 +37008,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 70.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Ihmir Smith-Marsette",
@@ -37019,7 +37019,7 @@
     {
      "p": "Rodney Adams",
      "y": 2017,
-     "sim": 64.0,
+     "sim": 65.0,
      "fant": 0.209
     },
     {
@@ -37038,7 +37038,7 @@
      "p": "Quez Watkins",
      "y": 2020,
      "sim": 62.0,
-     "fant": 0.707
+     "fant": 0.71
     }
    ]
   },
@@ -37058,7 +37058,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9199,
+   "actual_fantasy_pctl": 0.9171,
    "actual_pctl_post": 0.8238,
    "pick": 12.0,
    "nfl_entry_age": 20.7693,
@@ -37152,7 +37152,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 62.0,
-     "fant": 0.934
+     "fant": 0.925
     }
    ]
   },
@@ -37172,7 +37172,7 @@
    "is_star_post": 1,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9337,
+   "actual_fantasy_pctl": 0.9254,
    "actual_pctl_post": 0.7349,
    "pick": 10.0,
    "nfl_entry_age": 21.4456,
@@ -37368,19 +37368,19 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 66.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Marquez Stevenson",
      "y": 2021,
-     "sim": 63.0,
+     "sim": 64.0,
      "fant": 0.209
     },
     {
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.934
+     "fant": 0.925
     }
    ]
   },
@@ -37400,7 +37400,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.7238,
+   "actual_fantasy_pctl": 0.6934,
    "actual_pctl_post": 0.8893,
    "pick": 18.0,
    "nfl_entry_age": 21.7769,
@@ -37470,7 +37470,7 @@
      "p": "N'Keal Harry",
      "y": 2019,
      "sim": 69.0,
-     "fant": 0.644
+     "fant": 0.646
     },
     {
      "p": "Jerome Lane",
@@ -37628,7 +37628,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.9282,
+   "actual_fantasy_pctl": 0.9558,
    "actual_pctl_post": 0.7651,
    "pick": 52.0,
    "nfl_entry_age": 20.8296,
@@ -37742,7 +37742,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.8785,
+   "actual_fantasy_pctl": 0.8757,
    "actual_pctl_post": 0.8523,
    "pick": 43.0,
    "nfl_entry_age": 20.9884,
@@ -37836,7 +37836,7 @@
      "p": "Jaelon Darden",
      "y": 2021,
      "sim": 66.0,
-     "fant": 0.436
+     "fant": 0.434
     }
    ]
   },
@@ -37856,7 +37856,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6492,
+   "actual_fantasy_pctl": 0.6436,
    "actual_pctl_post": 0.297,
    "pick": 44.0,
    "nfl_entry_age": 21.4565,
@@ -37970,7 +37970,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.5138,
+   "actual_fantasy_pctl": 0.5083,
    "actual_pctl_post": 0.9581,
    "pick": 54.0,
    "nfl_entry_age": 21.3087,
@@ -38262,7 +38262,7 @@
      "p": "Juju Smith-Schuster",
      "y": 2017,
      "sim": 67.0,
-     "fant": 0.967
+     "fant": 0.97
     },
     {
      "p": "Leonte Carroo",
@@ -38286,7 +38286,7 @@
      "p": "Amari Cooper",
      "y": 2015,
      "sim": 60.0,
-     "fant": 0.945
+     "fant": 0.942
     },
     {
      "p": "Aaron Burbridge",
@@ -38622,7 +38622,7 @@
      "p": "Quez Watkins",
      "y": 2020,
      "sim": 61.0,
-     "fant": 0.707
+     "fant": 0.71
     },
     {
      "p": "Jason Brownlee",
@@ -38850,7 +38850,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Ronnie Bell",
@@ -38946,7 +38946,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 73.0,
-     "fant": 0.704
+     "fant": 0.707
     },
     {
      "p": "Jordan Payton",
@@ -39299,7 +39299,7 @@
     {
      "p": "Kendrick Bourne",
      "y": 2017,
-     "sim": 71.0,
+     "sim": 72.0,
      "fant": 0.812
     },
     {
@@ -39338,7 +39338,7 @@
    "is_star_post": 0,
    "low_conf": 0,
    "low_conf_reason": "",
-   "actual_fantasy_pctl": 0.6989,
+   "actual_fantasy_pctl": 0.7017,
    "actual_pctl_post": 0.6158,
    "pick": 191.0,
    "nfl_entry_age": 22.8364,
@@ -39420,7 +39420,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 62.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Kevin Coleman",
@@ -39516,7 +39516,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Shi Smith",
@@ -39882,7 +39882,7 @@
      "p": "George Pickens",
      "y": 2022,
      "sim": 59.0,
-     "fant": 0.928
+     "fant": 0.956
     },
     {
      "p": "Malik Knowles",
@@ -40685,7 +40685,7 @@
     {
      "p": "Tayvion Robinson",
      "y": 2024,
-     "sim": 64.0,
+     "sim": 63.0,
      "fant": null
     }
    ]
@@ -41118,7 +41118,7 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 66.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Gabe Marks",
@@ -41229,6 +41229,12 @@
      "fant": 0.209
     },
     {
+     "p": "Tayvion Robinson",
+     "y": 2024,
+     "sim": 74.0,
+     "fant": null
+    },
+    {
      "p": "Nyqwan Murray",
      "y": 2019,
      "sim": 73.0,
@@ -41239,12 +41245,6 @@
      "y": 2020,
      "sim": 72.0,
      "fant": 0.209
-    },
-    {
-     "p": "Tayvion Robinson",
-     "y": 2024,
-     "sim": 69.0,
-     "fant": null
     },
     {
      "p": "Drew Morgan",
@@ -41580,13 +41580,13 @@
      "p": "Jameson Williams",
      "y": 2022,
      "sim": 66.0,
-     "fant": 0.92
+     "fant": 0.917
     },
     {
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "Josh Downs",
@@ -42054,7 +42054,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.934
+     "fant": 0.925
     }
    ]
   },
@@ -42156,7 +42156,7 @@
      "p": "D.K. Metcalf",
      "y": 2019,
      "sim": 66.0,
-     "fant": 0.956
+     "fant": 0.953
     },
     {
      "p": "Jack Bech",
@@ -42276,7 +42276,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Jordan Payton",
@@ -42366,7 +42366,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 72.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "Tai Felton",
@@ -42948,7 +42948,7 @@
      "p": "Jalin Marshall",
      "y": 2016,
      "sim": 66.0,
-     "fant": 0.721
+     "fant": 0.724
     },
     {
      "p": "Malachi Corley",
@@ -43170,7 +43170,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 68.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Zavion Thomas",
@@ -43854,7 +43854,7 @@
      "p": "Hunter Renfrow",
      "y": 2019,
      "sim": 69.0,
-     "fant": 0.876
+     "fant": 0.878
     },
     {
      "p": "Anthony Gould",
@@ -44550,7 +44550,7 @@
      "p": "D.K. Metcalf",
      "y": 2019,
      "sim": 64.0,
-     "fant": 0.956
+     "fant": 0.953
     },
     {
      "p": "Jerome Lane",
@@ -45684,7 +45684,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 62.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Braylon Sanders",
@@ -46380,7 +46380,7 @@
      "p": "Austin Mack",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.511
+     "fant": 0.514
     },
     {
      "p": "Kearis Jackson",
@@ -47154,7 +47154,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Brian Thomas",
@@ -47400,13 +47400,13 @@
      "p": "Devonta Smith",
      "y": 2021,
      "sim": 61.0,
-     "fant": 0.95
+     "fant": 0.948
     },
     {
      "p": "Jameson Williams",
      "y": 2022,
      "sim": 60.0,
-     "fant": 0.92
+     "fant": 0.917
     },
     {
      "p": "Jalin Hyatt",
@@ -47514,7 +47514,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Terrace Marshall Jr.",
@@ -47976,7 +47976,7 @@
      "p": "Trevor Davis",
      "y": 2016,
      "sim": 62.0,
-     "fant": 0.508
+     "fant": 0.511
     },
     {
      "p": "Henry Ruggs",
@@ -48408,7 +48408,7 @@
      "p": "Jameson Williams",
      "y": 2022,
      "sim": 77.0,
-     "fant": 0.92
+     "fant": 0.917
     },
     {
      "p": "Tyquan Thornton",
@@ -48426,7 +48426,7 @@
      "p": "Devonta Smith",
      "y": 2021,
      "sim": 61.0,
-     "fant": 0.95
+     "fant": 0.948
     },
     {
      "p": "Jalin Hyatt",
@@ -48552,7 +48552,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 59.0,
-     "fant": 0.704
+     "fant": 0.707
     }
    ]
   },
@@ -48654,7 +48654,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 61.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Danny Gray",
@@ -48768,7 +48768,7 @@
      "p": "Jaelon Darden",
      "y": 2021,
      "sim": 66.0,
-     "fant": 0.436
+     "fant": 0.434
     },
     {
      "p": "Calvin Austin ",
@@ -49344,7 +49344,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 69.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Jaylin Lane",
@@ -49458,7 +49458,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 60.0,
-     "fant": 0.704
+     "fant": 0.707
     },
     {
      "p": "Josh Malone",
@@ -49674,13 +49674,13 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 61.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 59.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Dede Westbrook",
@@ -49800,7 +49800,7 @@
      "p": "Jaylen Waddle",
      "y": 2021,
      "sim": 64.0,
-     "fant": 0.953
+     "fant": 0.95
     },
     {
      "p": "Zachariah Branch",
@@ -49908,7 +49908,7 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 66.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Carlos Henderson",
@@ -50238,7 +50238,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 64.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "Antwane Wells Jr.",
@@ -50694,7 +50694,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 70.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Ryan Davis",
@@ -50709,16 +50709,16 @@
      "fant": 0.209
     },
     {
+     "p": "Tayvion Robinson",
+     "y": 2024,
+     "sim": 69.0,
+     "fant": null
+    },
+    {
      "p": "Nyqwan Murray",
      "y": 2019,
      "sim": 68.0,
      "fant": 0.209
-    },
-    {
-     "p": "Jaylin Lane",
-     "y": 2025,
-     "sim": 66.0,
-     "fant": null
     }
    ]
   },
@@ -51402,7 +51402,7 @@
      "p": "Austin Mack",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.511
+     "fant": 0.514
     }
    ]
   },
@@ -51744,7 +51744,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 68.0,
-     "fant": 0.718
+     "fant": 0.721
     }
    ]
   },
@@ -51981,22 +51981,22 @@
    "Year": 2024,
    "era": "prediction",
    "tier": 1,
-   "wrpi_post": 0.0433,
-   "wrpi_pre": 0.0686,
-   "raw_post": 24.3293,
-   "raw_pre": 19.0201,
-   "tb_score": -0.7543,
-   "diamond_score": -0.3017,
+   "wrpi_post": 0.0072,
+   "wrpi_pre": 0.0289,
+   "raw_post": 23.3296,
+   "raw_pre": 16.5301,
+   "tb_score": -0.9423,
+   "diamond_score": -0.2026,
    "is_diamond": 0,
    "is_star_pre": 0,
    "is_star_post": 0,
-   "low_conf": 1,
-   "low_conf_reason": "no verified birth date",
+   "low_conf": 0,
+   "low_conf_reason": "",
    "actual_fantasy_pctl": null,
    "actual_pctl_post": null,
    "pick": 270.0,
-   "nfl_entry_age": null,
-   "breakout_age": null,
+   "nfl_entry_age": 23.2498,
+   "breakout_age": 20.0383,
    "best_dom": 0.269,
    "final_ppa": 0.881,
    "explosion_p": 0.0959,
@@ -52008,7 +52008,7 @@
     "Draft capital": 10.8,
     "Final-season efficiency": 10.0,
     "Production volume": 0.2,
-    "NFL entry age": 1.0,
+    "NFL entry age": 0.0,
     "Breakout age": 0.0,
     "College dominator": 0.8,
     "Athletic explosion": 1.0,
@@ -52018,24 +52018,24 @@
     "Final-season efficiency": 6.8,
     "Production volume": 5.6,
     "Athletic explosion": 2.0,
-    "NFL entry age": 3.3,
-    "Breakout age": 0.0,
+    "NFL entry age": 0.0,
+    "Breakout age": 0.8,
     "College dominator": 0.8,
     "Alpha WR": 0.5
    },
    "tbz": {
     "best_dom": -0.358,
     "final_dom": -0.795,
-    "dom_age20": 0.0,
+    "dom_age20": 0.653,
     "n_seasons_30": -0.875,
     "best_yds": -1.016,
     "career_yds": 0.728,
     "final_ppa": 0.757,
     "best_ppa": -0.173,
     "best_usage": -0.686,
-    "nfl_entry_age": 0.0,
-    "breakout_age": 0.0,
-    "early_declare": 0.0,
+    "nfl_entry_age": 1.236,
+    "breakout_age": -0.473,
+    "early_declare": -0.691,
     "ras": -2.059,
     "explosion_p": -1.74,
     "speed_score": -2.619,
@@ -52053,32 +52053,20 @@
    },
    "similar": [
     {
+     "p": "Reggie Roberson",
+     "y": 2022,
+     "sim": 75.0,
+     "fant": 0.209
+    },
+    {
      "p": "Nyqwan Murray",
      "y": 2019,
-     "sim": 74.0,
+     "sim": 70.0,
      "fant": 0.209
     },
     {
      "p": "Ryan Davis",
      "y": 2019,
-     "sim": 72.0,
-     "fant": 0.209
-    },
-    {
-     "p": "Aaron Fuller",
-     "y": 2020,
-     "sim": 70.0,
-     "fant": 0.209
-    },
-    {
-     "p": "Reggie Roberson",
-     "y": 2022,
-     "sim": 69.0,
-     "fant": 0.209
-    },
-    {
-     "p": "Dazz Newsome",
-     "y": 2021,
      "sim": 68.0,
      "fant": 0.209
     },
@@ -52087,6 +52075,18 @@
      "y": 2022,
      "sim": 68.0,
      "fant": 0.209
+    },
+    {
+     "p": "Aaron Fuller",
+     "y": 2020,
+     "sim": 67.0,
+     "fant": 0.209
+    },
+    {
+     "p": "Jha'Quan Jackson",
+     "y": 2024,
+     "sim": 66.0,
+     "fant": null
     }
    ]
   },
@@ -52200,7 +52200,7 @@
      "p": "Michael Pittman Jr.",
      "y": 2020,
      "sim": 61.0,
-     "fant": 0.936
+     "fant": 0.934
     }
    ]
   },
@@ -52302,7 +52302,7 @@
      "p": "Garrett Wilson",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.934
+     "fant": 0.925
     },
     {
      "p": "KD Cannon",
@@ -52542,7 +52542,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 60.0,
-     "fant": 0.948
+     "fant": 0.945
     }
    ]
   },
@@ -52626,7 +52626,7 @@
      "p": "Kadarius Toney",
      "y": 2021,
      "sim": 73.0,
-     "fant": 0.71
+     "fant": 0.713
     },
     {
      "p": "Omar Cooper",
@@ -52637,7 +52637,7 @@
     {
      "p": "John Ross",
      "y": 2017,
-     "sim": 63.0,
+     "sim": 64.0,
      "fant": 0.757
     },
     {
@@ -53328,13 +53328,13 @@
      "p": "Skyy Moore",
      "y": 2022,
      "sim": 67.0,
-     "fant": 0.514
+     "fant": 0.508
     },
     {
      "p": "Sterling Shepard",
      "y": 2016,
      "sim": 66.0,
-     "fant": 0.917
+     "fant": 0.92
     },
     {
      "p": "Phillip Dorsett",
@@ -53544,7 +53544,7 @@
      "p": "Quez Watkins",
      "y": 2020,
      "sim": 66.0,
-     "fant": 0.707
+     "fant": 0.71
     },
     {
      "p": "Ihmir Smith-Marsette",
@@ -53562,7 +53562,7 @@
      "p": "Chris Olave",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.97
+     "fant": 0.967
     },
     {
      "p": "Josh Reynolds",
@@ -53679,10 +53679,10 @@
      "fant": null
     },
     {
-     "p": "Isaac TeSlaa",
-     "y": 2025,
+     "p": "Bug Howard",
+     "y": 2017,
      "sim": 63.0,
-     "fant": null
+     "fant": 0.209
     }
    ]
   },
@@ -53904,7 +53904,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 63.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "Jalen McMillan",
@@ -54126,7 +54126,7 @@
      "p": "Trevor Davis",
      "y": 2016,
      "sim": 63.0,
-     "fant": 0.508
+     "fant": 0.511
     },
     {
      "p": "Malik Benson",
@@ -54222,7 +54222,7 @@
      "p": "Brandon Aiyuk",
      "y": 2020,
      "sim": 68.0,
-     "fant": 0.948
+     "fant": 0.945
     },
     {
      "p": "Rashee Rice",
@@ -54474,7 +54474,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 62.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Dazz Newsome",
@@ -54582,7 +54582,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 62.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Shelton Gibson",
@@ -54924,7 +54924,7 @@
      "p": "Tim Jones",
      "y": 2021,
      "sim": 61.0,
-     "fant": 0.439
+     "fant": 0.436
     },
     {
      "p": "Ronnie Bell",
@@ -55488,7 +55488,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 69.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "DeMario Douglas",
@@ -55596,18 +55596,18 @@
      "p": "John Metchie",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.649
+     "fant": 0.644
     },
     {
      "p": "Jaylen Waddle",
      "y": 2021,
      "sim": 62.0,
-     "fant": 0.953
+     "fant": 0.95
     },
     {
      "p": "Terry Godwin",
      "y": 2019,
-     "sim": 61.0,
+     "sim": 62.0,
      "fant": 0.209
     },
     {
@@ -55836,7 +55836,7 @@
      "p": "Quez Watkins",
      "y": 2020,
      "sim": 60.0,
-     "fant": 0.707
+     "fant": 0.71
     },
     {
      "p": "Tai Felton",
@@ -55932,7 +55932,7 @@
      "p": "Marquez Callaway",
      "y": 2020,
      "sim": 65.0,
-     "fant": 0.704
+     "fant": 0.707
     },
     {
      "p": "Luke McCaffrey",
@@ -57099,7 +57099,7 @@
      "fant": null
     },
     {
-     "p": "Charleston Rambo",
+     "p": "Tre Turner",
      "y": 2022,
      "sim": 56.0,
      "fant": 0.209
@@ -57329,7 +57329,7 @@
     {
      "p": "Davon Grayson",
      "y": 2018,
-     "sim": 63.0,
+     "sim": 64.0,
      "fant": 0.209
     }
    ]
@@ -57441,10 +57441,10 @@
      "fant": null
     },
     {
-     "p": "Josh Johnson",
-     "y": 2022,
+     "p": "Xavier Weaver",
+     "y": 2024,
      "sim": 63.0,
-     "fant": 0.209
+     "fant": null
     }
    ]
   },
@@ -58217,7 +58217,7 @@
     {
      "p": "Jayden Reed",
      "y": 2023,
-     "sim": 65.0,
+     "sim": 66.0,
      "fant": null
     },
     {
@@ -58446,7 +58446,7 @@
      "p": "Kadarius Toney",
      "y": 2021,
      "sim": 66.0,
-     "fant": 0.71
+     "fant": 0.713
     },
     {
      "p": "Emeka Egbuka",
@@ -58457,7 +58457,7 @@
     {
      "p": "Germie Bernard",
      "y": 2026,
-     "sim": 64.0,
+     "sim": 65.0,
      "fant": null
     },
     {
@@ -59142,7 +59142,7 @@
      "p": "Isaiah Hodgins",
      "y": 2020,
      "sim": 64.0,
-     "fant": 0.715
+     "fant": 0.718
     },
     {
      "p": "Seth Williams",
@@ -60408,7 +60408,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 63.0,
-     "fant": 0.713
+     "fant": 0.715
     }
    ]
   },
@@ -60726,7 +60726,7 @@
      "p": "Parris Campbell",
      "y": 2019,
      "sim": 68.0,
-     "fant": 0.702
+     "fant": 0.704
     },
     {
      "p": "Omar Cooper",
@@ -60744,7 +60744,7 @@
      "p": "Jalin Marshall",
      "y": 2016,
      "sim": 60.0,
-     "fant": 0.721
+     "fant": 0.724
     },
     {
      "p": "ArDarius Stewart",
@@ -61998,7 +61998,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 59.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Stacy Coley",
@@ -62208,7 +62208,7 @@
      "p": "Dante Pettis",
      "y": 2018,
      "sim": 62.0,
-     "fant": 0.713
+     "fant": 0.715
     },
     {
      "p": "Dillon Mitchell",
@@ -62676,7 +62676,7 @@
      "p": "Braxton Berrios",
      "y": 2018,
      "sim": 71.0,
-     "fant": 0.718
+     "fant": 0.721
     },
     {
      "p": "Mario Alford",
@@ -62781,14 +62781,14 @@
      "fant": 0.558
     },
     {
-     "p": "Isaiah Neyor",
-     "y": 2025,
+     "p": "Ted Hurst",
+     "y": 2026,
      "sim": 63.0,
      "fant": null
     },
     {
-     "p": "Ted Hurst",
-     "y": 2026,
+     "p": "Isaiah Neyor",
+     "y": 2025,
      "sim": 63.0,
      "fant": null
     },
@@ -63024,13 +63024,13 @@
      "p": "Diontae Johnson",
      "y": 2019,
      "sim": 64.0,
-     "fant": 0.942
+     "fant": 0.939
     },
     {
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 63.0,
-     "fant": 0.699
+     "fant": 0.702
     }
    ]
   },
@@ -63126,7 +63126,7 @@
      "p": "Jalen Nailor",
      "y": 2022,
      "sim": 64.0,
-     "fant": 0.699
+     "fant": 0.702
     },
     {
      "p": "Kevin Coleman",
@@ -64097,7 +64097,7 @@
     "_t": 6,
     "n": 33,
     "hit_rate": 0.0,
-    "avg_outcome_pctl": 0.53
+    "avg_outcome_pctl": 0.531
    },
    {
     "_t": 7,
@@ -64121,7 +64121,7 @@
     "_t": 10,
     "n": 43,
     "hit_rate": 0.372,
-    "avg_outcome_pctl": 0.842
+    "avg_outcome_pctl": 0.841
    }
   ],
   "pre": [
@@ -64165,7 +64165,7 @@
     "_t": 7,
     "n": 40,
     "hit_rate": 0.05,
-    "avg_outcome_pctl": 0.547
+    "avg_outcome_pctl": 0.546
    },
    {
     "_t": 8,
