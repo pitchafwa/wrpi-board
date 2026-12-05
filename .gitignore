@@ -73,3 +73,6 @@ __pycache__/
 
 # icon working file (regenerate: python make_icons.py <source.png>)
 dashboard/icons/icon-master.png
+
+# Claude Code private permissions
+.claude/settings.local.json
