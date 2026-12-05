@@ -7,7 +7,42 @@ a branch / offline and only ship if the leave-one-class-out CV improves.
 
 - **Scheme / pace adjustment for college production** — normalise dominator & raw
   yards by team pass volume / pass-rate-over-expected (CFBD). Removes Air-Raid
-  inflation. *Test before implement.* (test in progress 2026-09-02)
+  inflation. *Test before implement.* BACKTESTED 2026-09: NEGATIVE (base LOCO-CV
+  +0.511; pass-adjusted dominator -0.003; +pass_rate penalty -0.010). Don't ship;
+  move to the negatives list below (not yet relabeled there, flagging on the
+  2026-12 docs pass).
+- **UNCOMMITTED, NEEDS A DECISION: `build_features_v3.py` and `build_outcomes.py`
+  have uncommitted local edits** (2026-09-21/22 session) that wire in the
+  2013-2014 class extension and the `top35_proj` isotonic recency-credit column.
+  Neither was adopted into the actual fit (`fit_wrpi_v2.py` still reads plain
+  `top35` / `win3_full`, confirmed unchanged) — but because these two files ARE
+  called by the live pipeline (`run_pipeline.sh`), leaving them modified would
+  silently add untested 2013-2014 rows to the next real board rescoring. A
+  revert (`git checkout -- build_features_v3.py build_outcomes.py`) was
+  attempted during this cleanup and blocked by the permission system as a
+  destructive action — **needs Tommy to either revert it himself, or explicitly
+  decide to keep + finish wiring the recency-credit column** (see "Recency
+  credit" below; that part tested well and was recommended to ship).
+- **Recency credit for still-developing prospects (isotonic projection)** —
+  TESTED, recommended to ship, NOT YET WIRED INTO PRODUCTION. Replaces "exclude
+  until 3 full NFL seasons resolved" with an isotonic projection (fit on fully-
+  resolved careers: early-career PPG -> eventual true outcome, same method as
+  the fantasy-basketball project) so an obvious current hit (e.g. Malik Nabers,
+  2 seasons in) counts for something instead of zero. LOCO-CV: by-class Spearman
+  ~flat (-0.010), pooled Spearman notably better (+0.078, better cross-class
+  score calibration). To actually ship: point `fit_wrpi_v2.py`'s target at
+  `top35_proj` and relax its `win3_full==1` gate to include players with >=1
+  real season. See DECISIONS.md and `compare_recency_credit.py`.
+- **Day 1 / Day 2 head-to-head accuracy — open question, not resolved.** The
+  live tiebreaker tool's validated edge over pick-alone is concentrated almost
+  entirely in Day 3 (Rounds 4-7); for Day 1 (Round 1) and Day 2 (Rounds 2-3) —
+  the ranges Tommy said matter most, in that order — it currently performs
+  *worse* than just trusting the pick (see DECISIONS.md table). Options never
+  decided between: (a) be upfront in the product that the tiebreaker's value is
+  Day-3-concentrated, (b) try to build real Day 1/2 edge (Day 1 sample is thin,
+  only 44 pairs — may not be reliably buildable), (c) leave as a documented
+  finding and move on. Scripts: `eval_day1_h2h.py`, `eval_h2h_by_day.py`,
+  `eval_tiebreaker_by_day.py`.
 
 ## Data / model (bigger swings)
 
@@ -27,6 +62,30 @@ a branch / offline and only ship if the leave-one-class-out CV improves.
   pick). A proper analyst projection (4for4-style) might, but no free historical
   source found. Revisit if a historical dataset surfaces or we replicate the
   methodology with FA/cuts/retirement transactions.
+- **Extending the training window to 2013** — BACKTESTED 2026-09-21, NEGATIVE.
+  CFBD depth audit found 2013 as the real floor for final-season PPA (CFBD has
+  zero PPA data before 2013, confirmed via live API query); box-score features
+  usable from ~2008. Built the extension and LOCO-CV'd it: delta -0.001. Don't
+  ship. Scripts kept: `build_pool_2013_2014.py`, `compare_2013_extension.py`.
+- **NDCG / top-weighted fitting objective** — TESTED 2026-09-21/22, NEGATIVE.
+  See DECISIONS.md for the full P-value sweep. Aggressive reweighting overfits
+  (too few informative rows per class); gentle reweighting is a wash and
+  doesn't improve precision@5 (the actual goal: spotting superstars/stars/solid
+  contributors, in that priority order). Current plain Spearman objective is at
+  least as good. Scripts: `fit_wrpi_ndcg.py`, `fit_wrpi_ndcg2.py`,
+  `fit_wrpi_ndcg_grid.py`, `eval_tiers.py`.
+- **Bust-indicator research (early-round RB)** — RESEARCHED 2026-09, findings
+  delivered, no model shipped. Strongest signal: low college receiving
+  involvement (`rec_share_of_touches`, +0.39 signed corr with draft-capital
+  residual) predicts RB bust risk. A standalone bust index overfits at n=58
+  mature R1-3 RBs (LOCO precision@5 only ~1.2x lift). Not shipped; revisit once
+  2024-2026 classes mature (~90 total by then). A cheap "bust watch" idea
+  (flag the ~2 lowest rupi_post-residual-vs-pick per class, ~1.3x lift) was
+  proposed but never built — still just an idea. Script: `research_bust.py`.
+- **KeepTradeCut as a market-comparison benchmark** — SCOPED, NOT RUN. See
+  DECISIONS.md "Data sourcing" for the full state (real per-player history
+  found back to 2020, survivorship-bias gap narrower than first feared, and
+  Tommy's instruction on how to backfill Ruggs/Reagor if this is resumed).
 - **Consensus big board / "beat the board"** — BACKTESTED 2026-09, NEGATIVE.
   ESPN pre-draft board (grade + overall rank, 2015-2021, n=193) as a proxy for
   analyst consensus. Board rank alone (Spearman +0.50) is a weaker anchor than the
